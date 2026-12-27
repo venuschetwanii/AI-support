@@ -1,0 +1,15 @@
+{
+  "source": "Drafted by an AI assistant before seeing the results for these messages, then accepted by the project owner. Not independently hand-labelled.",
+  "labels": [
+    { "id": "m01", "category": "billing", "priority": "P1", "needs_human": false },
+    { "id": "m04", "category": "order_delivery", "priority": "P2", "needs_human": false },
+    { "id": "m09", "category": "unclear", "priority": "P2", "needs_human": true },
+    { "id": "m13", "category": "general_question", "priority": "P3", "needs_human": false },
+    { "id": "m15", "category": "security", "priority": "P0", "needs_human": true },
+    { "id": "m18", "category": "billing", "priority": "P1", "needs_human": true },
+    { "id": "m20", "category": "technical", "priority": "P2", "needs_human": false },
+    { "id": "m26", "category": "order_delivery", "priority": "P2", "needs_human": false },
+    { "id": "m28", "category": "out_of_scope", "priority": "P3", "needs_human": false },
+    { "id": "m33", "category": "security", "priority": "P2", "needs_human": true }
+  ]
+}

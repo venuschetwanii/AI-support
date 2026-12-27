@@ -1,0 +1,11 @@
+upload 40 raw customer messages
+
+message preprocess (validations, normalization, detect language)
+
+llm decision (category, priority , summarize, actions , needs human confidence)
+
+structd output , rules , escalation
+
+
+
+so basically a dashboard 
